@@ -28,7 +28,7 @@ Security added after launch is archaeology. Threat modelling is fifteen minutes 
 
 ## When to use this
 
-Use threat-model when when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+Use threat-model when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
 
 
 ## What, why, who, how
@@ -37,17 +37,17 @@ Use threat-model when when designing anything with users, money, data or public 
 
 **Why:** Security added after launch is archaeology. Threat modelling is fifteen minutes before the hole exists. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
 
-**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+**Who:** Anyone doing this work with an AI agent, especially when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Follow the method in order: List assets; List actors; Walk each entry point; For each threat name impact and likelihood; fix high/high first, accept the rest in writing; Check the boring classics; Revisit when scope changes; new feature, new surface; List assets; List actors; Walk each entry point; For each threat name impact and likelihood; fix high/high first, accept the rest in writing; Check the boring classics; Revisit when scope changes; new feature, new surface. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+**How:** Work the 12 method steps below in order, starting with: List assets: data, money, accounts, reputation. What loss actually hurts?. Keep the evidence each step produces; the next step depends on it.
 
-**When:** Use it when when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+**When:** Use it when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
 
-**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+**Why yes:** Because you cannot protect what you have not listed, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
 
 ## Diagram
 
@@ -99,15 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Illustrative chart, effort against rework. This is a shape to think with, not measured data:
-
-```mermaid
-xychart-beta
-    title "Structure early vs rework late (illustrative)"
-    x-axis ["Skip steps", "Some steps", "Full method"]
-    y-axis "Relative cost" 0 --> 10
-    bar [9, 5, 2]
-```
+Checklist items to pass: 15. Description length: 487 characters, written to trigger this skill and not its neighbours.
 
 Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
 

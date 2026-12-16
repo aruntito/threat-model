@@ -1,6 +1,6 @@
 ---
 name: threat-model
-description: "Threat model a feature or system before building it. Use when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Covers list assets; list actors; walk each entry point; for each threat name impact and likelihood. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Threat model a feature or system before building it. Use when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Covers list assets; list actors; walk each entry point; for each threat name impact and likelihood. For anyone doing threat model with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in threat model must leave evidence the next box
 
 Scenario: you are designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. A careful run:
 
-1. List assets: data, money, accounts, reputation. What loss actually hurts?. Evidence noted before moving on.
-2. List actors: curious user, fraudster, competitor, insider, automated bots.. Evidence noted before moving on.
-3. Walk each entry point: auth, forms, uploads, APIs, webhooks, admin, third parties.. Evidence noted before moving on.
-4. For each threat name impact and likelihood; fix high/high first, accept the rest in writing.. Evidence noted before moving on.
-5. Check the boring classics: broken access control, injection, leaked secrets, no rate limits.. Evidence noted before moving on.
-6. Revisit when scope changes; new feature, new surface.. Evidence noted before moving on.
+1. List assets: data, money, accounts, reputation. What loss actually hurts?.
+2. List actors: curious user, fraudster, competitor, insider, automated bots..
+3. Walk each entry point: auth, forms, uploads, APIs, webhooks, admin, third parties..
+4. For each threat name impact and likelihood; fix high/high first, accept the rest in writing..
+5. Check the boring classics: broken access control, injection, leaked secrets, no rate limits..
+6. Revisit when scope changes; new feature, new surface..
 
 The output is the threat-model result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the threat-model result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] List assets
-- [ ] List actors
-- [ ] Walk each entry point
-- [ ] For each threat name impact and likelihood
-- [ ] Check the boring classics
-- [ ] Revisit when scope changes
+- [ ] List assets: data, money, accounts, reputation. What loss actually hurts?
+- [ ] List actors: curious user, fraudster, competitor, insider, automated bots
+- [ ] Walk each entry point: auth, forms, uploads, APIs, webhooks, admin, third parties
+- [ ] For each threat name impact and likelihood; fix high/high first, accept the rest in writing
+- [ ] Check the boring classics: broken access control, injection, leaked secrets, no rate limits
+- [ ] Revisit when scope changes; new feature, new surface
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 486 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 352 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for threat model: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After threat-model: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: list assets: data, money, accounts, reputation. What loss actually hurts? skipped, output looks finished, mistakes surface late.
+After threat-model: revisit when scope changes; new feature, new surface is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 

@@ -39,7 +39,7 @@ Use threat-model when designing anything with users, money, data or public expos
 
 **Who:** Anyone doing this work with an AI agent, especially when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: List assets: data, money, accounts, reputation. What loss actually hurts?. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: List assets: data, money, accounts, reputation. What loss actually hurts?. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in threat model must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. A careful run:
 
-1. List assets: data, money, accounts, reputation. What loss actually hurts?
-2. List actors: curious user, fraudster, competitor, insider, automated bots.
-3. Walk each entry point: auth, forms, uploads, APIs, webhooks, admin, third parties.
-4. For each threat name impact and likelihood; fix high/high first, accept the rest in writing.
-5. Check the boring classics: broken access control, injection, leaked secrets, no rate limits.
-6. Revisit when scope changes; new feature, new surface.
+1. List assets: data, money, accounts, reputation. What loss actually hurts?. Evidence noted before moving on.
+2. List actors: curious user, fraudster, competitor, insider, automated bots.. Evidence noted before moving on.
+3. Walk each entry point: auth, forms, uploads, APIs, webhooks, admin, third parties.. Evidence noted before moving on.
+4. For each threat name impact and likelihood; fix high/high first, accept the rest in writing.. Evidence noted before moving on.
+5. Check the boring classics: broken access control, injection, leaked secrets, no rate limits.. Evidence noted before moving on.
+6. Revisit when scope changes; new feature, new surface.. Evidence noted before moving on.
 
-The output is the threat model result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the threat-model result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- You cannot protect what you have not listed.
-- The attacker only needs one path; you need to close the realistic ones.
-- Teach the reflex: assets, actors, entry points, ranked fixes.
+- Ignoring this rule: you cannot protect what you have not listed.
+- Ignoring this rule: the attacker only needs one path; you need to close the realistic ones.
+- Ignoring this rule: teach the reflex: assets, actors, entry points, ranked fixes.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the threat model result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 487 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 486 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for threat model: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the threat model work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- You cannot protect what you have not listed.
-- The attacker only needs one path; you need to close the realistic ones.
-- Teach the reflex: assets, actors, entry points, ranked fixes.
+- Rushing past step 1 (list assets: data, money, accounts, reputation. What loss actually hurts?) because the output already looks finished.
+- Rushing past step 2 (list actors: curious user, fraudster, competitor, insider, automated bots.) because the output already looks finished.
+- Rushing past step 3 (walk each entry point: auth, forms, uploads, APIs, webhooks, admin, third parties.) because the output already looks finished.
 
 ## If it goes wrong
 

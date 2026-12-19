@@ -4,7 +4,7 @@ description: "Threat model a feature or system before building it. Use when desi
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Threat Model
@@ -25,6 +25,10 @@ Security added after launch is archaeology. Threat modelling is fifteen minutes 
 - You cannot protect what you have not listed.
 - The attacker only needs one path; you need to close the realistic ones.
 - Teach the reflex: assets, actors, entry points, ranked fixes.
+
+## Security reflex
+
+List assets, actors and entry points before building. Rank fixes by real impact and likelihood, check the boring classics first, revisit when scope changes.
 
 ## When to use this
 
